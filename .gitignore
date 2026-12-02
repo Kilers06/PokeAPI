@@ -1,0 +1,3 @@
+.cache_pokeapi/
+__pycache__/
+.venv/
